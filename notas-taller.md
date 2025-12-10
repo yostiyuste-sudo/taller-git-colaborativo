@@ -2,4 +2,4 @@
 
 - participantes: Yosti Yuste
 - tema: Github colaborativo
-- Colabodor Paula Diaz
+- Colaborador Paula Diaz
